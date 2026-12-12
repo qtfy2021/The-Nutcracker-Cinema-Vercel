@@ -2,6 +2,7 @@
   "name": "rbo-cinema-vercel",
   "version": "1.0.0",
   "private": true,
+  "type": "module",
   "scripts": {
     "dev": "npx serve public",
     "build": "echo 'Static site - no build step needed'",

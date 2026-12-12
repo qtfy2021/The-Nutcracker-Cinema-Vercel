@@ -1,26 +1,22 @@
-import { json } from 'https://esm.sh/vercel/node'
+import fs from 'node:fs/promises'
+import path from 'node:path'
+import { fileURLToPath } from 'node:url'
+
+const __dirname = path.dirname(fileURLToPath(import.meta.url))
+const DATA_DIR = path.join(__dirname, 'data')
 
 const API_URL = 'https://open.bigmodel.cn/api/paas/v4/chat/completions'
 const MODEL = 'glm-4-flash'
-
-const DATA_DIR = new URL('../src/data/', import.meta.url)
 
 let filmsData, screeningsData, placesData, venueListingsData, faqData
 
 async function loadData() {
   if (!filmsData) {
-    const fs = await import('node:fs/promises')
-    const filmsRaw = JSON.parse(await fs.readFile(new URL('films.json', DATA_DIR), 'utf-8'))
-    const screeningsRaw = JSON.parse(await fs.readFile(new URL('screenings.json', DATA_DIR), 'utf-8'))
-    const placesRaw = JSON.parse(await fs.readFile(new URL('places.json', DATA_DIR), 'utf-8'))
-    const venueRaw = JSON.parse(await fs.readFile(new URL('venue_listings.json', DATA_DIR), 'utf-8'))
-    const faqRaw = JSON.parse(await fs.readFile(new URL('faq.json', DATA_DIR), 'utf-8'))
-
-    filmsData = filmsRaw
-    screeningsData = screeningsRaw
-    placesData = placesRaw
-    venueListingsData = venueRaw
-    faqData = faqRaw
+    filmsData = JSON.parse(await fs.readFile(path.join(DATA_DIR, 'films.json'), 'utf-8'))
+    screeningsData = JSON.parse(await fs.readFile(path.join(DATA_DIR, 'screenings.json'), 'utf-8'))
+    placesData = JSON.parse(await fs.readFile(path.join(DATA_DIR, 'places.json'), 'utf-8'))
+    venueListingsData = JSON.parse(await fs.readFile(path.join(DATA_DIR, 'venue_listings.json'), 'utf-8'))
+    faqData = JSON.parse(await fs.readFile(path.join(DATA_DIR, 'faq.json'), 'utf-8'))
   }
 }
 
@@ -207,24 +203,27 @@ async function runChat(history, apiKey) {
 
 export default async function handler(req, res) {
   if (req.method !== 'POST') {
-    return res.status(405).json({ error: 'Method not allowed' })
+    res.status(405).json({ error: 'Method not allowed' })
+    return
   }
 
   try {
     const { messages } = req.body
     if (!messages || !Array.isArray(messages)) {
-      return res.status(400).json({ error: 'Missing messages array' })
+      res.status(400).json({ error: 'Missing messages array' })
+      return
     }
 
     const apiKey = process.env.ZHIPU_API_KEY
     if (!apiKey) {
-      return res.status(500).json({ error: 'API key not configured' })
+      res.status(500).json({ error: 'API key not configured', reply: 'Chat is unavailable (no API key set). Please contact the site administrator.' })
+      return
     }
 
     const reply = await runChat(messages, apiKey)
-    return res.status(200).json({ reply })
+    res.status(200).json({ reply })
   } catch (err) {
     console.error('Chat API error:', err)
-    return res.status(500).json({ error: 'Internal server error', reply: 'Sorry, I could not process your request. Please try again.' })
+    res.status(500).json({ error: 'Internal server error', reply: 'Sorry, I could not process your request. Please try again.' })
   }
 }

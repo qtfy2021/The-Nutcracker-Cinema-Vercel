@@ -1,0 +1,272 @@
+{
+  "_comment": "Selected UK cinema productions for the Christmas campaign. Broadcast times are UK-wide programme dates. Local listings are maintained separately.",
+  "retrieved": "2026-12-10",
+  "films": [
+    {
+      "id": "nutcracker",
+      "title_en": "The Nutcracker",
+      "company": "The Royal Ballet",
+      "type": "Ballet",
+      "source": "https://www.rbo.org.uk/production/the-nutcracker-peter-wright?mode=cinema",
+      "synopsis": "Clara receives a wooden nutcracker at a Christmas party. When she returns to look for it that night, her familiar home gives way to a snow-covered forest and the Kingdom of Sweets.",
+      "runtime": "About 2 hours 5 minutes including one interval.",
+      "language": "Ballet, no language needed",
+      "age": "Suitable for ages 5+",
+      "warnings": [
+        "Flashing lights and dry ice are used in the production"
+      ],
+      "broadcast": "UK cinema broadcast on 1 December 2026 at 19:15 GMT.",
+      "cast": "Cast listed on the website: Clara - Marianna Tsembenhoi; Sugar Plum Fairy - Mayara Magri; Prince - Reece Clarke; Drosselmeyer - James Hay; Hans-Peter / Nutcracker - Taisuke Nakao; Drosselmeyer's Assistant - Caspar Lench; conductor - Charlotte Politi. The cinema broadcast cast may differ; check the actual screening.",
+      "creative": "Choreography Peter Wright after Lev Ivanov; music Tchaikovsky; designer Julia Trevelyan Oman; lighting Mark Henderson.",
+      "highlights": "Music highlights: Waltz of the Flowers, Dance of the Reed Flutes, Dance of the Sugar Plum Fairy. Peter Wright's production has been performed by The Royal Ballet since 1984, and this season marks Wright's centenary.",
+      "good_for": [
+        "Families with children aged 5+",
+        "First-time ballet audiences",
+        "Friends or couples wanting a Christmas outing",
+        "Tchaikovsky fans"
+      ],
+      "aliases": [
+        "胡桃夹子",
+        "胡桃鉗",
+        "胡桃钳"
+      ],
+      "finder": "https://cinemas.rbo.org.uk/?title=the-nutcracker",
+      "broadcast_date": "2026-12-01",
+      "runtime_minutes": 125,
+      "featured": true
+    },
+    {
+      "id": "carmen",
+      "title_en": "Carmen",
+      "company": "The Royal Opera",
+      "type": "Opera",
+      "source": "https://www.rbo.org.uk/production/carmen-damiano-michieletto?mode=cinema",
+      "synopsis": "Carmen wants the freedom to choose whom she loves. When she turns away from Don José, his jealousy puts her in danger.",
+      "runtime": "About 3 hours 25 minutes including one interval",
+      "language": "Sung in French with English surtitles",
+      "age": "Suitable for ages 8+",
+      "warnings": [
+        "Depicts murder, themes of a sexual nature and violence",
+        "Loud blank gunshots in Act I"
+      ],
+      "broadcast": "UK cinema broadcast on 10 November 2026 at 19:00 GMT.",
+      "cast": "Cast listed on the website: Carmen - Ginger Costa-Jackson; Don Jose - Russell Thomas; Micaela - Adriana Gonzalez; Escamillo - Alexander Vinogradov; Frasquita - Seohyun Go; Mercedes - Ellen Pearson; conductor - Sesto Quatrini.",
+      "creative": "Music Georges Bizet; director Damiano Michieletto; set designer Paolo Fantin; costumes Carla Teti; lighting Alessandro Carletti.",
+      "highlights": "The website page does not list music highlights.",
+      "good_for": [
+        "Opera fans happy to sit for 3.5 hours",
+        "People who like strong plots and drama",
+        "Not suitable for young children or anyone avoiding violent content"
+      ],
+      "aliases": [
+        "卡门",
+        "卡門"
+      ],
+      "finder": "https://cinemas.rbo.org.uk/?title=carmen",
+      "broadcast_date": "2026-11-10",
+      "runtime_minutes": 205,
+      "featured": false
+    },
+    {
+      "id": "gotterdammerung",
+      "title_en": "Götterdämmerung",
+      "aliases": [
+        "诸神的黄昏",
+        "诸神黄昏",
+        "Twilight of the Gods",
+        "Goetterdaemmerung"
+      ],
+      "type": "Opera",
+      "company": "The Royal Opera",
+      "source": "https://www.rbo.org.uk/production/gotterdammerung-barrie-kosky?mode=cinema",
+      "finder": "https://cinemas.rbo.org.uk/?title=gotterdammerung",
+      "featured": false,
+      "synopsis": "Siegfried is tricked into betraying Brünnhilde. A stolen ring ties their fate to that of the gods in the final opera of Wagner’s Ring cycle.",
+      "creative": "Wagner, directed by Barrie Kosky.",
+      "cast": "Elisabet Strid (Brünnhilde), Andreas Schager (Siegfried).",
+      "runtime_minutes": 350,
+      "runtime": "About 5 hours 50 minutes including two intervals.",
+      "broadcast_date": "2027-02-03",
+      "broadcast": "UK cinema broadcast: 2027-02-03 at 16:45 GMT.",
+      "language": "Sung in German",
+      "age": "RBO suggests 15+.",
+      "warnings": [
+        "Nudity, images of dead animals and deaths involving violence or fire."
+      ],
+      "good_for": [
+        "Mythology and large-scale orchestral drama. Allow almost six hours."
+      ]
+    },
+    {
+      "id": "la-fanciulla-del-west",
+      "title_en": "La fanciulla del West",
+      "aliases": [
+        "西部女郎",
+        "西部少女",
+        "The Girl of the Golden West",
+        "Fanciulla"
+      ],
+      "type": "Opera",
+      "company": "The Metropolitan Opera",
+      "source": "https://www.metliveinhd.co.uk/seasoninfo/",
+      "finder": "https://cinemas.rbo.org.uk/?title=La-fanciulla-del-West",
+      "featured": false,
+      "synopsis": "Minnie runs a tavern in a California gold-mining town. When she falls for an outlaw, she must decide how far she will go to protect him.",
+      "creative": "Puccini, directed by Richard Jones.",
+      "cast": "SeokJong Baek (Dick Johnson).",
+      "runtime_minutes": 195,
+      "runtime": "About 3 hours 15 minutes including one interval.",
+      "broadcast_date": "2027-01-23",
+      "broadcast": "UK cinema broadcast: 2027-01-23 at 18:00 GMT.",
+      "language": "Sung in Italian",
+      "age": "No age rating recorded here. Check the local cinema.",
+      "warnings": [],
+      "good_for": [
+        "A Western told through opera, with a romance at its centre."
+      ],
+      "additional_sources": [
+        "https://www.rbo.org.uk/latest-news/royal-ballet-and-opera-announces-2026-27-cinema-season",
+        "https://www.stamfordartscentre.com/whats-on/all-shows/the-metropolitan-opera-la-fanciulla-del-west/14222"
+      ]
+    },
+    {
+      "id": "manon",
+      "title_en": "Manon",
+      "aliases": [
+        "曼侬",
+        "曼儂",
+        "玛侬",
+        "玛农"
+      ],
+      "type": "Ballet",
+      "company": "The Royal Ballet",
+      "source": "https://www.rbo.org.uk/production/manon-kenneth-macmillan/cinema",
+      "finder": "https://cinemas.rbo.org.uk/?title=manon",
+      "featured": false,
+      "synopsis": "In eighteenth-century Paris, Manon falls for the student Des Grieux while another life of wealth and security beckons.",
+      "creative": "Kenneth MacMillan’s choreography to music by Jules Massenet.",
+      "cast": "Yasmine Naghdi (Manon), William Bracewell (Des Grieux).",
+      "runtime_minutes": 190,
+      "runtime": "About 3 hours 10 minutes including two intervals.",
+      "broadcast_date": "2026-10-27",
+      "broadcast": "UK cinema broadcast: 2026-10-27 at 19:15 GMT.",
+      "language": "Story told through dance.",
+      "age": "RBO lists a BBFC 15 rating.",
+      "warnings": [],
+      "good_for": [
+        "An intense character-driven love story told through dance."
+      ]
+    },
+    {
+      "id": "cosi-fan-tutte",
+      "title_en": "Così fan tutte",
+      "aliases": [
+        "女人皆如此",
+        "女人心",
+        "Cosi"
+      ],
+      "type": "Opera",
+      "company": "The Royal Opera",
+      "source": "https://www.rbo.org.uk/production/cosi-fan-tutte-netia-jones?mode=cinema",
+      "finder": "https://cinemas.rbo.org.uk/?title=cosi-fan-tutte",
+      "featured": false,
+      "synopsis": "Two men make a wager about their partners’ fidelity. As they put their relationships to the test, the game begins to undo their certainties.",
+      "creative": "Mozart, directed by Netia Jones.",
+      "cast": "Louise Alder (Fiordiligi), Simone McIntosh (Dorabella), Gerald Finley (Don Alfonso).",
+      "runtime_minutes": 210,
+      "runtime": "About 3 hours 30 minutes including one interval.",
+      "broadcast_date": "2027-02-23",
+      "broadcast": "UK cinema broadcast: 2027-02-23 at 18:45 GMT.",
+      "language": "Sung in Italian",
+      "age": "Guidance pending on the production page.",
+      "warnings": [],
+      "good_for": [
+        "A Mozart comedy about love, trust and manipulation."
+      ]
+    },
+    {
+      "id": "alices-adventures-in-wonderland",
+      "title_en": "Alice’s Adventures in Wonderland",
+      "aliases": [
+        "Alice",
+        "Alice in Wonderland",
+        "爱丽丝梦游仙境",
+        "爱丽丝漫游奇境",
+        "爱丽丝梦游奇境"
+      ],
+      "type": "Ballet",
+      "company": "The Royal Ballet",
+      "source": "https://www.rbo.org.uk/production/alices-adventures-in-wonderland-christopher-wheeldon?mode=cinema",
+      "finder": "https://cinemas.rbo.org.uk/?title=alices-adventures-in-wonderland",
+      "featured": false,
+      "synopsis": "Alice follows the White Rabbit into Wonderland, where a tea party becomes a tap dance and a grinning cat appears through stage magic.",
+      "creative": "Christopher Wheeldon’s choreography, Joby Talbot’s score and Bob Crowley’s designs.",
+      "cast": "Francesca Hayward (Alice), James Hay (White Rabbit), Steven McRae (Mad Hatter).",
+      "runtime_minutes": 170,
+      "runtime": "About 2 hours 50 minutes including one interval.",
+      "broadcast_date": "2027-03-23",
+      "broadcast": "UK cinema broadcast: 2027-03-23 at 19:15 GMT.",
+      "language": "Story told through dance.",
+      "age": "No age rating recorded here. Check the local cinema.",
+      "warnings": [],
+      "good_for": [
+        "A familiar fantasy told through colour, puppetry and playful dance."
+      ]
+    },
+    {
+      "id": "tosca",
+      "title_en": "Tosca",
+      "aliases": [
+        "托斯卡",
+        "托丝卡"
+      ],
+      "type": "Opera",
+      "company": "The Royal Opera",
+      "source": "https://www.rbo.org.uk/production/tosca-oliver-mears?mode=cinema",
+      "finder": "https://cinemas.rbo.org.uk/?title=tosca",
+      "featured": false,
+      "synopsis": "When her lover shelters a fugitive in Rome, singer Floria Tosca comes up against the police chief Scarpia. His bargain turns their love story into a thriller.",
+      "creative": "Puccini, directed by Oliver Mears.",
+      "cast": "Aleksandra Kurzak (Tosca), Saimir Pirgu (Cavaradossi), Christopher Maltman (Scarpia).",
+      "runtime_minutes": 195,
+      "runtime": "About 3 hours 15 minutes including two intervals.",
+      "broadcast_date": "2027-05-05",
+      "broadcast": "UK cinema broadcast: 2027-05-05 at 19:00 BST.",
+      "language": "Sung in Italian",
+      "age": "RBO suggests 14+.",
+      "warnings": [
+        "Violence, execution, blood, sexual assault, implied torture, suicide and loud gunfire."
+      ],
+      "good_for": [
+        "Fast-moving political drama and high emotional stakes."
+      ]
+    },
+    {
+      "id": "romeo-and-juliet",
+      "title_en": "Romeo and Juliet",
+      "aliases": [
+        "Romeo & Juliet",
+        "罗密欧与朱丽叶",
+        "罗密欧和朱丽叶"
+      ],
+      "type": "Ballet",
+      "company": "The Royal Ballet",
+      "source": "https://www.rbo.org.uk/production/romeo-and-juliet-kenneth-macmillan?mode=cinema",
+      "finder": "https://cinemas.rbo.org.uk/?title=romeo-and-juliet",
+      "featured": false,
+      "synopsis": "Two young people fall in love while their families are locked in a feud. Shakespeare’s balcony scene becomes a duet danced to Prokofiev.",
+      "creative": "Kenneth MacMillan’s choreography to music by Sergei Prokofiev.",
+      "cast": "Fumi Kaneko (Juliet), Vadim Muntagirov (Romeo).",
+      "runtime_minutes": 170,
+      "runtime": "About 2 hours 50 minutes including one interval.",
+      "broadcast_date": "2027-05-25",
+      "broadcast": "UK cinema broadcast: 2027-05-25 at 19:15 BST.",
+      "language": "Story told through dance.",
+      "age": "No age rating recorded here. Check the local cinema.",
+      "warnings": [],
+      "good_for": [
+        "A familiar Shakespeare tragedy with a story you can follow through the dancers’ gestures."
+      ]
+    }
+  ]
+}

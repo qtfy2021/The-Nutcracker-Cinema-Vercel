@@ -1,0 +1,275 @@
+{
+  "_comment": "示例数据，影院和场次均为虚构，与活动页一致。真实场次在 cinemas.rbo.org.uk，官网页面读不到。价格单位英镑。",
+  "venues": [
+    {
+      "id": "oxford",
+      "city": "Oxford",
+      "city_zh": "牛津",
+      "name": "Oxford Lantern Cinema",
+      "lat": 51.752,
+      "lon": -1.258,
+      "prices": {
+        "adult": 16,
+        "concession": 13,
+        "child": 10
+      },
+      "screenings": [
+        {
+          "film": "nutcracker",
+          "date": "2026-12-13",
+          "time": "14:00"
+        },
+        {
+          "film": "nutcracker",
+          "date": "2026-12-16",
+          "time": "19:00"
+        },
+        {
+          "film": "nutcracker",
+          "date": "2026-12-23",
+          "time": "14:30"
+        }
+      ]
+    },
+    {
+      "id": "cambridge",
+      "city": "Cambridge",
+      "city_zh": "剑桥",
+      "name": "Cambridge Riverside Screen",
+      "lat": 52.205,
+      "lon": 0.119,
+      "prices": {
+        "adult": 16,
+        "concession": 13,
+        "child": 10
+      },
+      "screenings": [
+        {
+          "film": "nutcracker",
+          "date": "2026-12-13",
+          "time": "14:00"
+        },
+        {
+          "film": "nutcracker",
+          "date": "2026-12-20",
+          "time": "19:00"
+        },
+        {
+          "film": "nutcracker",
+          "date": "2026-12-23",
+          "time": "11:00"
+        }
+      ]
+    },
+    {
+      "id": "reading",
+      "city": "Reading",
+      "city_zh": "雷丁",
+      "name": "Reading Station Picture Rooms",
+      "lat": 51.454,
+      "lon": -0.978,
+      "prices": {
+        "adult": 15,
+        "concession": 12,
+        "child": 9
+      },
+      "screenings": [
+        {
+          "film": "nutcracker",
+          "date": "2026-12-13",
+          "time": "14:00"
+        },
+        {
+          "film": "nutcracker",
+          "date": "2026-12-16",
+          "time": "19:00"
+        },
+        {
+          "film": "nutcracker",
+          "date": "2026-12-23",
+          "time": "14:30"
+        }
+      ]
+    },
+    {
+      "id": "brighton",
+      "city": "Brighton",
+      "city_zh": "布莱顿",
+      "name": "Brighton Pier Road Cinema",
+      "lat": 50.823,
+      "lon": -0.137,
+      "prices": {
+        "adult": 15,
+        "concession": 12,
+        "child": 9
+      },
+      "screenings": [
+        {
+          "film": "nutcracker",
+          "date": "2026-12-13",
+          "time": "14:00"
+        },
+        {
+          "film": "nutcracker",
+          "date": "2026-12-20",
+          "time": "19:00"
+        },
+        {
+          "film": "nutcracker",
+          "date": "2026-12-23",
+          "time": "11:00"
+        }
+      ]
+    },
+    {
+      "id": "guildford",
+      "city": "Guildford",
+      "city_zh": "吉尔福德",
+      "name": "Guildford Castle Screen",
+      "lat": 51.236,
+      "lon": -0.57,
+      "prices": {
+        "adult": 16,
+        "concession": 13,
+        "child": 10
+      },
+      "screenings": [
+        {
+          "film": "nutcracker",
+          "date": "2026-12-13",
+          "time": "14:00"
+        },
+        {
+          "film": "nutcracker",
+          "date": "2026-12-16",
+          "time": "19:00"
+        },
+        {
+          "film": "nutcracker",
+          "date": "2026-12-23",
+          "time": "14:30"
+        }
+      ]
+    },
+    {
+      "id": "bristol",
+      "city": "Bristol",
+      "city_zh": "布里斯托",
+      "name": "Bristol Harbour Picture House",
+      "lat": 51.454,
+      "lon": -2.588,
+      "prices": {
+        "adult": 15,
+        "concession": 12,
+        "child": 9
+      },
+      "screenings": [
+        {
+          "film": "nutcracker",
+          "date": "2026-12-13",
+          "time": "14:00"
+        },
+        {
+          "film": "nutcracker",
+          "date": "2026-12-20",
+          "time": "19:00"
+        },
+        {
+          "film": "nutcracker",
+          "date": "2026-12-23",
+          "time": "11:00"
+        }
+      ]
+    },
+    {
+      "id": "birmingham",
+      "city": "Birmingham",
+      "city_zh": "伯明翰",
+      "name": "Birmingham Canal Cinema",
+      "lat": 52.486,
+      "lon": -1.89,
+      "prices": {
+        "adult": 14,
+        "concession": 11,
+        "child": 8
+      },
+      "screenings": [
+        {
+          "film": "nutcracker",
+          "date": "2026-12-13",
+          "time": "14:00"
+        },
+        {
+          "film": "nutcracker",
+          "date": "2026-12-16",
+          "time": "19:00"
+        },
+        {
+          "film": "nutcracker",
+          "date": "2026-12-23",
+          "time": "14:30"
+        }
+      ]
+    },
+    {
+      "id": "manchester",
+      "city": "Manchester",
+      "city_zh": "曼彻斯特",
+      "name": "Manchester Northern Light Screen",
+      "lat": 53.481,
+      "lon": -2.243,
+      "prices": {
+        "adult": 15,
+        "concession": 12,
+        "child": 9
+      },
+      "screenings": [
+        {
+          "film": "nutcracker",
+          "date": "2026-12-13",
+          "time": "14:00"
+        },
+        {
+          "film": "nutcracker",
+          "date": "2026-12-20",
+          "time": "19:00"
+        },
+        {
+          "film": "nutcracker",
+          "date": "2026-12-23",
+          "time": "11:00"
+        }
+      ]
+    },
+    {
+      "id": "leeds",
+      "city": "Leeds",
+      "city_zh": "利兹",
+      "name": "Leeds Arcade Cinema",
+      "lat": 53.8,
+      "lon": -1.549,
+      "prices": {
+        "adult": 14,
+        "concession": 11,
+        "child": 8
+      },
+      "screenings": [
+        {
+          "film": "nutcracker",
+          "date": "2026-12-13",
+          "time": "14:00"
+        },
+        {
+          "film": "nutcracker",
+          "date": "2026-12-16",
+          "time": "19:00"
+        },
+        {
+          "film": "nutcracker",
+          "date": "2026-12-23",
+          "time": "14:30"
+        }
+      ]
+    }
+  ]
+}
