@@ -1,0 +1,369 @@
+{
+ "_comment": "地名坐标（约数，用于估算直线距离）和邮编区号对应。",
+ "places": [
+  {
+   "name": "London",
+   "zh": "伦敦",
+   "lat": 51.507,
+   "lon": -0.128
+  },
+  {
+   "name": "Oxford",
+   "zh": "牛津",
+   "lat": 51.752,
+   "lon": -1.258
+  },
+  {
+   "name": "Cambridge",
+   "zh": "剑桥",
+   "lat": 52.205,
+   "lon": 0.119
+  },
+  {
+   "name": "Reading",
+   "zh": "雷丁",
+   "lat": 51.454,
+   "lon": -0.978
+  },
+  {
+   "name": "Brighton",
+   "zh": "布莱顿",
+   "lat": 50.823,
+   "lon": -0.137
+  },
+  {
+   "name": "Guildford",
+   "zh": "吉尔福德",
+   "lat": 51.236,
+   "lon": -0.57
+  },
+  {
+   "name": "Bristol",
+   "zh": "布里斯托",
+   "lat": 51.454,
+   "lon": -2.588
+  },
+  {
+   "name": "Birmingham",
+   "zh": "伯明翰",
+   "lat": 52.486,
+   "lon": -1.89
+  },
+  {
+   "name": "Manchester",
+   "zh": "曼彻斯特",
+   "lat": 53.481,
+   "lon": -2.243
+  },
+  {
+   "name": "Leeds",
+   "zh": "利兹",
+   "lat": 53.8,
+   "lon": -1.549
+  },
+  {
+   "name": "Bath",
+   "zh": "巴斯",
+   "lat": 51.381,
+   "lon": -2.36
+  },
+  {
+   "name": "Southampton",
+   "zh": "南安普顿",
+   "lat": 50.904,
+   "lon": -1.404
+  },
+  {
+   "name": "Milton Keynes",
+   "zh": "米尔顿凯恩斯",
+   "lat": 52.041,
+   "lon": -0.759
+  },
+  {
+   "name": "Slough",
+   "zh": "斯劳",
+   "lat": 51.511,
+   "lon": -0.595
+  },
+  {
+   "name": "Windsor",
+   "zh": "温莎",
+   "lat": 51.481,
+   "lon": -0.61
+  },
+  {
+   "name": "Canterbury",
+   "zh": "坎特伯雷",
+   "lat": 51.28,
+   "lon": 1.08
+  },
+  {
+   "name": "Norwich",
+   "zh": "诺里奇",
+   "lat": 52.629,
+   "lon": 1.293
+  },
+  {
+   "name": "Nottingham",
+   "zh": "诺丁汉",
+   "lat": 52.954,
+   "lon": -1.15
+  },
+  {
+   "name": "Sheffield",
+   "zh": "谢菲尔德",
+   "lat": 53.383,
+   "lon": -1.466
+  },
+  {
+   "name": "Liverpool",
+   "zh": "利物浦",
+   "lat": 53.408,
+   "lon": -2.992
+  },
+  {
+   "name": "Newcastle",
+   "zh": "纽卡斯尔",
+   "lat": 54.978,
+   "lon": -1.618
+  },
+  {
+   "name": "Cardiff",
+   "zh": "卡迪夫",
+   "lat": 51.481,
+   "lon": -3.179
+  },
+  {
+   "name": "Edinburgh",
+   "zh": "爱丁堡",
+   "lat": 55.953,
+   "lon": -3.188
+  },
+  {
+   "name": "Glasgow",
+   "zh": "格拉斯哥",
+   "lat": 55.864,
+   "lon": -4.252
+  },
+  {
+   "name": "Leicester",
+   "zh": "莱斯特",
+   "lat": 52.637,
+   "lon": -1.135
+  },
+  {
+   "name": "Coventry",
+   "zh": "考文垂",
+   "lat": 52.407,
+   "lon": -1.51
+  },
+  {
+   "name": "Exeter",
+   "zh": "埃克塞特",
+   "lat": 50.726,
+   "lon": -3.527
+  },
+  {
+   "name": "York",
+   "zh": "约克",
+   "lat": 53.959,
+   "lon": -1.081
+  },
+  {
+   "name": "Cheltenham",
+   "zh": "切尔滕纳姆",
+   "lat": 51.899,
+   "lon": -2.078
+  },
+  {
+   "name": "Swindon",
+   "zh": "斯温顿",
+   "lat": 51.556,
+   "lon": -1.779
+  },
+  {
+   "name": "Luton",
+   "zh": "卢顿",
+   "lat": 51.879,
+   "lon": -0.418
+  },
+  {
+   "name": "Watford",
+   "zh": "沃特福德",
+   "lat": 51.655,
+   "lon": -0.396
+  },
+  {
+   "name": "Croydon",
+   "zh": "克罗伊登",
+   "lat": 51.376,
+   "lon": -0.098
+  },
+  {
+   "name": "Kingston",
+   "zh": "金斯顿",
+   "lat": 51.412,
+   "lon": -0.3
+  },
+  {
+   "name": "Richmond",
+   "zh": "里士满",
+   "lat": 51.461,
+   "lon": -0.303
+  },
+  {
+   "name": "Egham",
+   "zh": "埃格姆",
+   "lat": 51.43,
+   "lon": -0.56
+  },
+  {
+   "name": "Woking",
+   "zh": "沃金",
+   "lat": 51.319,
+   "lon": -0.559
+  },
+  {
+   "name": "Crawley",
+   "zh": "克劳利",
+   "lat": 51.109,
+   "lon": -0.187
+  },
+  {
+   "name": "Maidstone",
+   "zh": "梅德斯通",
+   "lat": 51.272,
+   "lon": 0.529
+  },
+  {
+   "name": "Winchester",
+   "zh": "温彻斯特",
+   "lat": 51.063,
+   "lon": -1.308
+  },
+  {
+   "name": "Portsmouth",
+   "zh": "朴茨茅斯",
+   "lat": 50.819,
+   "lon": -1.088
+  },
+  {
+   "name": "Bournemouth",
+   "zh": "伯恩茅斯",
+   "lat": 50.72,
+   "lon": -1.88
+  },
+  {
+   "name": "Peterborough",
+   "zh": "彼得伯勒",
+   "lat": 52.573,
+   "lon": -0.242
+  },
+  {
+   "name": "Ipswich",
+   "zh": "伊普斯威奇",
+   "lat": 52.057,
+   "lon": 1.155
+  },
+  {
+   "name": "Worcester",
+   "zh": "伍斯特",
+   "lat": 52.192,
+   "lon": -2.22
+  },
+  {
+   "name": "Derby",
+   "zh": "德比",
+   "lat": 52.922,
+   "lon": -1.476
+  },
+  {
+   "name": "Bradford",
+   "zh": "布拉德福德",
+   "lat": 53.795,
+   "lon": -1.759
+  },
+  {
+   "name": "Hull",
+   "zh": "赫尔",
+   "lat": 53.744,
+   "lon": -0.332
+  },
+  {
+   "name": "Durham",
+   "zh": "达勒姆",
+   "lat": 54.776,
+   "lon": -1.575
+  },
+  {
+   "name": "Chester",
+   "zh": "切斯特",
+   "lat": 53.19,
+   "lon": -2.89
+  }
+ ],
+ "postcode_areas": {
+  "OX": "Oxford",
+  "CB": "Cambridge",
+  "RG": "Reading",
+  "BN": "Brighton",
+  "GU": "Guildford",
+  "BS": "Bristol",
+  "B": "Birmingham",
+  "M": "Manchester",
+  "LS": "Leeds",
+  "BA": "Bath",
+  "SO": "Southampton",
+  "MK": "Milton Keynes",
+  "SL": "Slough",
+  "CT": "Canterbury",
+  "NR": "Norwich",
+  "NG": "Nottingham",
+  "S": "Sheffield",
+  "L": "Liverpool",
+  "NE": "Newcastle",
+  "CF": "Cardiff",
+  "EH": "Edinburgh",
+  "G": "Glasgow",
+  "LE": "Leicester",
+  "CV": "Coventry",
+  "EX": "Exeter",
+  "YO": "York",
+  "SN": "Swindon",
+  "LU": "Luton",
+  "WD": "Watford",
+  "CR": "Croydon",
+  "KT": "Kingston",
+  "TW": "Richmond",
+  "PO": "Portsmouth",
+  "BH": "Bournemouth",
+  "PE": "Peterborough",
+  "IP": "Ipswich",
+  "WR": "Worcester",
+  "DE": "Derby",
+  "BD": "Bradford",
+  "HU": "Hull",
+  "DH": "Durham",
+  "CH": "Chester",
+  "ME": "Maidstone",
+  "RH": "Crawley",
+  "GL": "Cheltenham",
+  "WC": "London",
+  "EC": "London",
+  "E": "London",
+  "N": "London",
+  "NW": "London",
+  "SE": "London",
+  "SW": "London",
+  "W": "London",
+  "EN": "London",
+  "HA": "London",
+  "IG": "London",
+  "UB": "London",
+  "BR": "London",
+  "DA": "London",
+  "SM": "London",
+  "RM": "London",
+  "TN": "Maidstone"
+ }
+}

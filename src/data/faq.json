@@ -1,0 +1,45 @@
+{
+  "_comment": "FAQ. Source noted per entry; entries without a website source are this campaign page's own notes.",
+  "faq": [
+    {
+      "q": "How do I book?",
+      "a": "The RBO website does not sell cinema tickets directly. Go to cinemas.rbo.org.uk (run by Trafalgar Releasing), choose the film and a cinema, then pick seats and pay on that cinema's own page. This assistant cannot place orders.",
+      "source": "https://cinemas.rbo.org.uk/?title=the-nutcracker"
+    },
+    {
+      "q": "How much are tickets?",
+      "a": "Cinemas set their own prices. Only quote a price returned by the lookup, label sample estimates, and confirm real prices on the cinema page.",
+      "source": "No prices on the RBO film pages"
+    },
+    {
+      "q": "Is The Nutcracker live?",
+      "a": "RBO gives 1 December 2026 at 19:15 GMT as the advertised cinema broadcast. Individual cinemas programme repeat screenings on other dates.",
+      "source": "https://www.rbo.org.uk/production/the-nutcracker-peter-wright?mode=cinema"
+    },
+    {
+      "q": "Can I bring children?",
+      "a": "The Nutcracker is suitable for ages 5+ and uses flashing lights and dry ice. Carmen is suitable for ages 8+ and depicts murder, themes of a sexual nature and violence. The website also says children under 5 are not admitted to the theatre; that applies to live shows at the Royal Opera House in London. For cinemas, check the cinema's own rules.",
+      "source": "RBO film pages"
+    },
+    {
+      "q": "Is there accessibility information?",
+      "a": "The website describes the Royal Opera House in London: over 100 step-free seats and an assistive listening system. Cinemas vary, so check with the cinema before booking. The website also offers the Access Scheme (priority booking), a BSL synopsis and a visual guide.",
+      "source": "https://www.rbo.org.uk/visit/access-scheme"
+    },
+    {
+      "q": "Is there a dress code?",
+      "a": "No. Wear what you would normally wear to the cinema.",
+      "source": "Campaign page note"
+    },
+    {
+      "q": "Will the cast change?",
+      "a": "The website lists the cast for the production shown on the page. The cinema broadcast cast may differ, so check the actual screening.",
+      "source": "RBO film pages"
+    },
+    {
+      "q": "Is this the official customer service?",
+      "a": "This is a university concept prototype. The campaign examples are fictional. Venue listings are a dated snapshot and the cinema confirms seats and prices.",
+      "source": "Campaign page note"
+    }
+  ]
+}
