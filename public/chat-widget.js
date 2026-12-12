@@ -10,6 +10,7 @@
     var toggle = document.createElement('button');
     toggle.className = 'chat-toggle';
     toggle.id = 'chatToggle';
+    toggle.title = 'Ask the Guide';
     toggle.textContent = '💬';
     toggle.onclick = toggleChat;
 
